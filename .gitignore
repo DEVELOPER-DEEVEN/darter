@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+*.dylib
+
+# Environment
+.env
+.env.local
+.env.*.local
+*.env
+
+# Firebase credentials (CRITICAL - NEVER COMMIT)
+firebase-service-account.json
+firebase-adminsdk-*.json
+serviceAccountKey.json
+*-firebase-*.json
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Databases
+*.db
+*.sqlite3
+*.sql
+
+# Logs
+logs/
+*.log
+
+# Test coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Docker
+.dockerignore
+
+# Misc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/

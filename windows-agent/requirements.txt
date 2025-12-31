@@ -1,0 +1,24 @@
+# Windows Agent Dependencies
+
+# Core
+httpx==0.26.0
+asyncio-mqtt==0.16.2
+
+# UI (for system tray)
+pystray==0.19.5
+Pillow==10.2.0
+
+# Windows automation (copy from backend)
+pyautogui==0.9.54
+keyboard==0.13.5
+pyscreeze==0.1.30
+pygetwindow==0.0.9
+
+# Configuration
+python-dotenv==1.0.1
+
+# Logging
+python-json-logger==2.0.7
+
+# Service installation (Windows)
+pywin32==306; sys_platform == 'win32'

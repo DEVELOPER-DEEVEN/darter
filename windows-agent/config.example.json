@@ -1,0 +1,11 @@
+{
+  "backend_url": "http://localhost:8000",
+  "api_key": "wcua_your_api_key_here",
+  "poll_interval": 5,
+  "log_level": "INFO",
+  "log_file": "logs/agent.log",
+  "auto_start": false,
+  "version": "2.0.0",
+  "max_retries": 3,
+  "retry_delay": 2
+}
